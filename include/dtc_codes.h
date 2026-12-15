@@ -9,7 +9,7 @@ struct DtcInfo {
   const char* possibleCause;
 };
 
-// قائمة مبدئية لرموز أعطال شائعة في أنظمة BMW الكلاسيكية (أمثلة تعليمية/تشخيصية)
+
 static const DtcInfo KNOWN_DTCS[] = {
   {1211, "DME Control Unit", "Internal DME fault or power supply / ground issue"},
   {1215, "Air Flow Sensor (AFM)", "AFM potentiometer/flap fault, harness open/short, or intake air leak"},
